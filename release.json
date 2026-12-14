@@ -1,30 +1,26 @@
 {
-  "release": "c5-starlight-20261215",
+  "release": "celestial-awakening-ca1-20261215",
   "rules": "R4",
-  "pace": "flow5",
-  "supply": "relay1",
-  "power": "surge1",
-  "constellation": "c5",
-  "gver": "4f5s1c5",
-  "sourceSHA256": "42aa6e973d3e770224cd4184ab80c402fcadd0fb3b81eea3f098eea79cf5e9bb",
+  "edition": "ca1",
+  "constellation": "ca1",
+  "gver": "ca1",
+  "sourceSHA256": "d2bba74f71696902a84c61995a9431d89783789e72acdbc146d40997f036bd39",
+  "awakeningSHA256": "75222ff19d9633bba09d9e243a7722d9bd78854434535f3b6c61ddf7eb177952",
+  "previous": "ec9e97cce6c91ccfbc60a207f3473228eb4495fe",
+  "starlightPayloadSHA256": "42aa6e973d3e770224cd4184ab80c402fcadd0fb3b81eea3f098eea79cf5e9bb",
+  "classic": "./?classic=1",
   "artCredits": "credits.html",
-  "highlights": [
-    "The CORE changes shape through all nine stages from SEED to COSMOS.",
-    "C5 AMPLIFY automatically widens aim for three simulated seconds after a five-link chain.",
-    "Triple tap to call stars and hold the countdown with OVER DRIVE. Hold CORE and release to summon a completed constellation.",
-    "82 representative stars and 28 constellation charts with discovery filters, star chimes and an untimed observatory.",
-    "C4 and C5 retain distinct challenges, Ghost formats and best records. Controls have changed since the previous release."
-  ],
+  "discovery": "Shared journal. No record migration. Independent CA1 personal bests, challenges and Ghost encoding.",
   "verification": {
-    "localSuites": 74,
-    "localChecks": 6611,
-    "failedSuites": 0,
-    "source": "Local VM, source and model tests, run against an isolated copy; see accompanying project records.",
-    "browser": "Isolated Edge and Chrome. Desktop and mobile layouts, simulated touch input, two-tab BEST, C4 and C5 Ghost playback, summons, retry, 9 chart viewports and 4 direct-file launches. No physical phone test.",
-    "audioContextAndAssistiveClick": "Simulated environment; physical devices and assistive technologies were not verified.",
-    "physicalTouch": false,
-    "audioQuality": false,
-    "deviceFPS": false
+    "legacySuites": 74,
+    "legacyChecks": 6612,
+    "browser": "Isolated desktop browser and simulated mobile layouts. Not a physical phone or speaker test.",
+    "constellations": 28,
+    "eventTypes": 4
   },
-  "storage": "Existing discovery records and legacy C4 records are preserved by supported compatibility paths. Browser storage may be unavailable and non-cooperative cross-tab operations have limitations."
+  "highlights": [
+    "Choose a constellation in the paused roster, or hold the CORE to cast on release.",
+    "Chain distinct types in under eight seconds. Full-resource support effects can earn one fixed surplus bonus each.",
+    "Four seeded sky events, one decision at a time. Total freeze from chains is capped at 45 seconds."
+  ]
 }

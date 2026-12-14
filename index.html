@@ -8,6 +8,20 @@
 <meta property="og:title" content="ASTRAL CORE — COSMIC SCALE ASCENSION">
 <meta property="og:description" content="未来を予測し、人間が選ぶ。60秒＋連鎖で宇宙を育てるローカルWORLD MODEL。友人のGhostとも対戦。">
 <meta property="og:type" content="website">
+<!-- CA1:entry -->
+<script data-entry="ca1">
+// Any historical rules or challenge URL stays on the exact Starlight engine.
+(()=>{
+ if(typeof location.replace!=='function')return;
+ const p=new URLSearchParams(location.search);
+ const old=['rules','challenge','pace','supply','power','constellation','gver','ghost','classic'].some(k=>p.has(k));
+ if(!old||p.get('edition')==='ca1'&&p.get('constellation')==='ca1'){
+  const u=new URL('./awakening.html',location.href);u.search=location.search;u.hash=location.hash;
+  location.replace(u.href);
+ }
+})();
+</script>
+<!-- CA1:end -->
 <title>ASTRAL CORE — COSMIC SCALE ASCENSION</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2303050d'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%2382edff' stroke-width='2'/%3E%3Cellipse cx='32' cy='32' rx='26' ry='8' transform='rotate(-35 32 32)' fill='none' stroke='%23b694ff' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='5' fill='%23e8fbff'/%3E%3C/svg%3E">
 <style>
@@ -716,6 +730,9 @@
 </svg>
 <div class="orbital-subtitle">星をつなぎ、宇宙を育てる。</div>
 </div>
+<!-- CA1:link -->
+<style>#app:not(.connected) .orbital-subtitle{letter-spacing:.26em}#app.connected #oldLink{display:none}#oldLink{position:absolute;right:3.2%;bottom:max(14px,env(safe-area-inset-bottom));font:13px Georgia,serif;letter-spacing:.12em;color:#ffe0a5;z-index:9;text-decoration:none;border-bottom:1px solid #dcae7259;padding:10px 3px}#oldLink:focus-visible{outline:2px solid white}@media(max-width:730px){#oldLink{font:12px system-ui;letter-spacing:.07em;right:50%;transform:translateX(50%);white-space:nowrap;bottom:max(1px,env(safe-area-inset-bottom))}#app:not(.connected) .hint{visibility:hidden}}@media(max-height:510px){#oldLink{right:2%;transform:none}}</style><a id="oldLink" href="./awakening.html" aria-label="新ルールに戻る">STARLIGHT　/　覚醒編へ →</a>
+<!-- CA1:back -->
 <header class="topbar" id="topbar">
 <div class="brand"><svg aria-hidden="true" class="brand-mark" viewBox="0 0 44 44" fill="none"><g stroke="#e6ca98" stroke-width="1.15"><circle cx="22" cy="22" r="15"/><ellipse cx="22" cy="22" rx="22" ry="6" transform="rotate(-34 22 22)"/><path d="M22 1v6M22 37v6"/></g><path d="M22 11Q22 22 32 22 22 22 22 33 22 22 12 22 22 22 22 11" fill="#fff1c9"/><circle cx="34" cy="13" r="2" fill="#e3faff"/></svg><div><h1>ASTRAL CORE</h1><small id="gameTitle">NEURAL SYNC TEST / 60s</small></div></div>
 <div class="session mono"><span class="session-time" id="clock">00:00:00 JST</span><span class="status-text"><i class="live-dot"></i><span id="linkState">STANDBY</span></span><button type="button" class="star-book-home" id="starBookHome" aria-label="星の記録を開く"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M12 6 Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/><path d="M7 7v7M4 10.5h6M15 9l5-1m-5 5 5-1"/></svg>星の記録</button><button type="button" class="star-book-home observatory-home" id="observatoryHome" aria-label="時間無制限の観測モードを開く"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M7 8 19 2l3 7-13 4zM8 10l-6 3 1 3 6-3m3 0-5 9m5-9 5 9M17 3l3 7"/></svg>観測</button><button type="button" class="utility" id="helpButton" aria-label="遊び方を開く">?</button><button type="button" class="utility" id="pauseButton" aria-label="一時停止" hidden>Ⅱ</button><button type="button" class="model-button" id="modelButton" aria-label="未来の連鎖を予測" aria-pressed="false"><i id="modelSlots" aria-hidden="true">◇ 3</i>MODEL</button><button type="button" class="sound" id="sound" aria-label="サウンドを有効にする" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4Z"/><path class="sound-wave" d="M16 8c3 2 3 6 0 8m3-11c5 4 5 10 0 14"/><path class="sound-off" d="m17 9 5 6m0-6-5 6"/></svg><span class="sound-label">SOUND</span></button></div>
