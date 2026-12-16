@@ -13,6 +13,7 @@
 // Any historical rules or challenge URL stays on the exact Starlight engine.
 (()=>{
  if(typeof location.replace!=='function')return;
+ if(!location.search&&!location.hash){location.replace(new URL('./dominion12.html',location.href).href);return}
  const p=new URLSearchParams(location.search);
  const old=['rules','challenge','pace','supply','power','constellation','gver','ghost','classic'].some(k=>p.has(k));
  if(!old||p.get('edition')==='ca1'&&p.get('constellation')==='ca1'){
