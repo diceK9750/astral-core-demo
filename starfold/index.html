@@ -284,7 +284,7 @@ function promptTurn(){
  else if(s.level===2)tell('都に落ちる星に気をつけて');
  else if(s.level===3)tell('星が一つだけ、場所を変えた');
  else if(s.level===6)tell('少なく消して、次にそろえる');
- else if(s.level===7)tell('三手目を見据えて、最初の一折り');
+ else if(s.level===7)tell(s.left===3?'三手目を見据えて、最初の一折り':'最後にそろう形を作ろう');
  else tell('都を守り、朱い星をすべて消そう');
 }
 function clearChoice(){
